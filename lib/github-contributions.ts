@@ -38,7 +38,7 @@ export type ContributionSnapshot = {
 };
 
 export const contributionSnapshot: ContributionSnapshot = {
-  "fetchedAt": "2026-11-30T19:16:00.692Z",
+  "fetchedAt": "2026-12-02T02:34:44.762Z",
   "login": "jsperry0807-rgb",
   "contributions": 866,
   "commits": 810,
@@ -48,11 +48,11 @@ export const contributionSnapshot: ContributionSnapshot = {
   "privateContributions": 0,
   "repositories": 21,
   "activeDays": 77,
-  "totalDays": 366,
+  "totalDays": 368,
   "longestStreak": 7,
-  "activePercent": 21.03825136612022,
+  "activePercent": 20.92391304347826,
   "windowStart": "2025-11-30",
-  "windowEnd": "2026-11-30",
+  "windowEnd": "2026-12-02",
   "weeks": [
     {
       "firstDay": "2025-11-30",
@@ -2146,6 +2146,16 @@ export const contributionSnapshot: ContributionSnapshot = {
           "date": "2026-11-30",
           "count": 0,
           "weekday": 1
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "weekday": 2
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "weekday": 3
         }
       ]
     }
