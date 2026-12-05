@@ -38,21 +38,21 @@ export type ContributionSnapshot = {
 };
 
 export const contributionSnapshot: ContributionSnapshot = {
-  "fetchedAt": "2026-12-04T14:52:55.387Z",
+  "fetchedAt": "2026-12-05T15:39:20.294Z",
   "login": "jsperry0807-rgb",
-  "contributions": 866,
-  "commits": 810,
-  "pullRequests": 32,
+  "contributions": 890,
+  "commits": 832,
+  "pullRequests": 33,
   "issues": 3,
   "reviews": 0,
   "privateContributions": 0,
-  "repositories": 21,
-  "activeDays": 77,
-  "totalDays": 370,
+  "repositories": 22,
+  "activeDays": 80,
+  "totalDays": 371,
   "longestStreak": 7,
-  "activePercent": 20.81081081081081,
+  "activePercent": 21.563342318059302,
   "windowStart": "2025-11-30",
-  "windowEnd": "2026-12-04",
+  "windowEnd": "2026-12-05",
   "weeks": [
     {
       "firstDay": "2025-11-30",
@@ -2074,7 +2074,7 @@ export const contributionSnapshot: ContributionSnapshot = {
         },
         {
           "date": "2026-11-18",
-          "count": 0,
+          "count": 15,
           "weekday": 3
         },
         {
@@ -2159,13 +2159,18 @@ export const contributionSnapshot: ContributionSnapshot = {
         },
         {
           "date": "2026-12-03",
-          "count": 0,
+          "count": 1,
           "weekday": 4
         },
         {
           "date": "2026-12-04",
-          "count": 0,
+          "count": 8,
           "weekday": 5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "weekday": 6
         }
       ]
     }
@@ -2192,6 +2197,10 @@ export const contributionSnapshot: ContributionSnapshot = {
       "commits": 21
     },
     {
+      "name": "jsperry0807-rgb/door-security",
+      "commits": 18
+    },
+    {
       "name": "JaSperryTech/lootquest-3d-main",
       "commits": 17
     },
@@ -2208,15 +2217,15 @@ export const contributionSnapshot: ContributionSnapshot = {
       "commits": 12
     },
     {
+      "name": "jsperry0807-rgb/offense-tracker",
+      "commits": 12
+    },
+    {
       "name": "JaSperryTech/MrKlinsForm",
       "commits": 10
     },
     {
       "name": "jsperry0807-rgb/idea-incubator",
-      "commits": 8
-    },
-    {
-      "name": "jsperry0807-rgb/offense-tracker",
       "commits": 8
     },
     {
