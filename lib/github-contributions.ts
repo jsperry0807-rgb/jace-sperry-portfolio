@@ -38,21 +38,21 @@ export type ContributionSnapshot = {
 };
 
 export const contributionSnapshot: ContributionSnapshot = {
-  "fetchedAt": "2026-12-13T21:39:48.065Z",
+  "fetchedAt": "2026-12-15T01:48:00.712Z",
   "login": "jsperry0807-rgb",
-  "contributions": 884,
-  "commits": 826,
-  "pullRequests": 33,
+  "contributions": 860,
+  "commits": 803,
+  "pullRequests": 32,
   "issues": 3,
   "reviews": 0,
   "privateContributions": 0,
   "repositories": 22,
-  "activeDays": 76,
-  "totalDays": 365,
+  "activeDays": 77,
+  "totalDays": 367,
   "longestStreak": 7,
-  "activePercent": 20.82191780821918,
+  "activePercent": 20.98092643051771,
   "windowStart": "2025-12-14",
-  "windowEnd": "2026-12-13",
+  "windowEnd": "2026-12-15",
   "weeks": [
     {
       "firstDay": "2025-12-14",
@@ -2141,6 +2141,16 @@ export const contributionSnapshot: ContributionSnapshot = {
           "date": "2026-12-13",
           "count": 0,
           "weekday": 0
+        },
+        {
+          "date": "2026-12-14",
+          "count": 3,
+          "weekday": 1
+        },
+        {
+          "date": "2026-12-15",
+          "count": 0,
+          "weekday": 2
         }
       ]
     }
@@ -2159,10 +2169,6 @@ export const contributionSnapshot: ContributionSnapshot = {
       "commits": 171
     },
     {
-      "name": "Dakotakuhn12/Hangman-Game",
-      "commits": 42
-    },
-    {
       "name": "jsperry0807-rgb/ShadowMesh",
       "commits": 21
     },
@@ -2175,6 +2181,14 @@ export const contributionSnapshot: ContributionSnapshot = {
       "commits": 17
     },
     {
+      "name": "Dakotakuhn12/Hangman-Game",
+      "commits": 16
+    },
+    {
+      "name": "jsperry0807-rgb/offense-tracker",
+      "commits": 15
+    },
+    {
       "name": "jsperry0807-rgb/Voxel-Game",
       "commits": 15
     },
@@ -2184,10 +2198,6 @@ export const contributionSnapshot: ContributionSnapshot = {
     },
     {
       "name": "JaSperryTech/GitDemo",
-      "commits": 12
-    },
-    {
-      "name": "jsperry0807-rgb/offense-tracker",
       "commits": 12
     },
     {
