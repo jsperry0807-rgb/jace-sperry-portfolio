@@ -38,7 +38,7 @@ export type ContributionSnapshot = {
 };
 
 export const contributionSnapshot: ContributionSnapshot = {
-  "fetchedAt": "2026-12-19T12:11:20.575Z",
+  "fetchedAt": "2026-12-20T12:20:16.720Z",
   "login": "jsperry0807-rgb",
   "contributions": 860,
   "commits": 803,
@@ -47,53 +47,13 @@ export const contributionSnapshot: ContributionSnapshot = {
   "reviews": 0,
   "privateContributions": 0,
   "repositories": 22,
-  "activeDays": 77,
-  "totalDays": 371,
+  "activeDays": 74,
+  "totalDays": 365,
   "longestStreak": 7,
-  "activePercent": 20.754716981132077,
-  "windowStart": "2025-12-14",
-  "windowEnd": "2026-12-19",
+  "activePercent": 20.273972602739725,
+  "windowStart": "2025-12-21",
+  "windowEnd": "2026-12-20",
   "weeks": [
-    {
-      "firstDay": "2025-12-14",
-      "days": [
-        {
-          "date": "2025-12-14",
-          "count": 0,
-          "weekday": 0
-        },
-        {
-          "date": "2025-12-15",
-          "count": 11,
-          "weekday": 1
-        },
-        {
-          "date": "2025-12-16",
-          "count": 2,
-          "weekday": 2
-        },
-        {
-          "date": "2025-12-17",
-          "count": 1,
-          "weekday": 3
-        },
-        {
-          "date": "2025-12-18",
-          "count": 0,
-          "weekday": 4
-        },
-        {
-          "date": "2025-12-19",
-          "count": 0,
-          "weekday": 5
-        },
-        {
-          "date": "2025-12-20",
-          "count": 0,
-          "weekday": 6
-        }
-      ]
-    },
     {
       "firstDay": "2025-12-21",
       "days": [
@@ -2171,6 +2131,16 @@ export const contributionSnapshot: ContributionSnapshot = {
           "date": "2026-12-19",
           "count": 0,
           "weekday": 6
+        }
+      ]
+    },
+    {
+      "firstDay": "2026-12-20",
+      "days": [
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "weekday": 0
         }
       ]
     }
