@@ -38,21 +38,21 @@ export type ContributionSnapshot = {
 };
 
 export const contributionSnapshot: ContributionSnapshot = {
-  "fetchedAt": "2026-12-20T12:20:16.720Z",
+  "fetchedAt": "2026-12-21T15:26:23.925Z",
   "login": "jsperry0807-rgb",
-  "contributions": 860,
-  "commits": 803,
-  "pullRequests": 32,
+  "contributions": 846,
+  "commits": 790,
+  "pullRequests": 31,
   "issues": 3,
   "reviews": 0,
   "privateContributions": 0,
   "repositories": 22,
   "activeDays": 74,
-  "totalDays": 365,
+  "totalDays": 366,
   "longestStreak": 7,
-  "activePercent": 20.273972602739725,
+  "activePercent": 20.21857923497268,
   "windowStart": "2025-12-21",
-  "windowEnd": "2026-12-20",
+  "windowEnd": "2026-12-21",
   "weeks": [
     {
       "firstDay": "2025-12-21",
@@ -2141,6 +2141,11 @@ export const contributionSnapshot: ContributionSnapshot = {
           "date": "2026-12-20",
           "count": 0,
           "weekday": 0
+        },
+        {
+          "date": "2026-12-21",
+          "count": 0,
+          "weekday": 1
         }
       ]
     }
@@ -2169,10 +2174,6 @@ export const contributionSnapshot: ContributionSnapshot = {
     {
       "name": "JaSperryTech/lootquest-3d-main",
       "commits": 17
-    },
-    {
-      "name": "Dakotakuhn12/Hangman-Game",
-      "commits": 16
     },
     {
       "name": "jsperry0807-rgb/offense-tracker",
@@ -2216,6 +2217,10 @@ export const contributionSnapshot: ContributionSnapshot = {
     },
     {
       "name": "jsperry0807-rgb/fullStackTwemp",
+      "commits": 3
+    },
+    {
+      "name": "Dakotakuhn12/Hangman-Game",
       "commits": 3
     },
     {
